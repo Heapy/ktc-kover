@@ -4,7 +4,7 @@ A self-contained local Kotlin Toolchain plugin for JVM coverage with **Kover 0.9
 It runs the project's tests with the Kover agent, generates HTML and JaCoCo-compatible
 XML, and checks a minimum line coverage percentage.
 
-Pinned to **Kotlin Toolchain 0.13.0** and its default Kotlin 2.4.20. Supported hosts:
+Pinned to **Kotlin Toolchain 0.14.1** and its default Kotlin 2.4.20. Supported hosts:
 macOS and Linux. Coverage uses the consuming project's own wrapper and test settings.
 The sequential runner reuses the normal build directory and executes JVM tests once.
 
@@ -188,7 +188,7 @@ deleting other module/platform diagnostics. CI runs these on Ubuntu and macOS.
 
 - [Kover agent configuration](https://github.com/Kotlin/kotlinx-kover/blob/v0.9.11/kover-jvm-agent/docs/index.md)
 - [Kover reporting implementation](https://github.com/Kotlin/kotlinx-kover/blob/v0.9.11/kover-features-jvm/src/main/java/kotlinx/kover/features/jvm/KoverLegacyFeatures.kt)
-- [Toolchain JVM argument parsing](https://github.com/JetBrains/kotlin-toolchain/blob/v0.13.0/sources/amper-cli/src/org/jetbrains/amper/cli/options/userJvmArgsOption.kt)
+- [Toolchain JVM argument parsing](https://github.com/JetBrains/kotlin-toolchain/blob/v0.14.1/sources/amper-cli/src/org/jetbrains/amper/cli/options/userJvmArgsOption.kt)
 
 Apache-2.0; see [LICENSE](LICENSE). Kover and Kotlin Toolchain retain their respective
 upstream licenses. This project is an independent integration.
