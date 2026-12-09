@@ -91,7 +91,7 @@ temporary("ktc kover smoke ") { temporary ->
     check(!html.exists())
     test.writeText(originalTest)
     module.writeText(originalModule + "    includeTags: [\"missing-tag\"]\n")
-    toolchain(project, "do", "koverReport", "-m", "example", succeeds = false, diagnostic = "no tests were discovered")
+    toolchain(project, "do", "koverReport", "-m", "example", succeeds = false, diagnostic = "No tests were discovered.")
     check(!xml.exists())
     module.writeText(originalModule)
     toolchain(project, "check", "koverCheck", "-m", "example")
@@ -138,7 +138,7 @@ temporary("ktc kover smoke ") { temporary ->
     check(!sharedXml.exists() && !sharedHtml.exists()) { "Failed tests retained stale reports" }
     test.writeText(countedTest)
     module.writeText(originalModule + "    includeTags: [\"missing-tag\"]\n")
-    coverage(succeeds = false, diagnostic = "no tests were discovered")
+    coverage(succeeds = false, diagnostic = "No tests were discovered.")
     check(!sharedXml.exists())
     module.writeText(originalModule)
     coverage()
