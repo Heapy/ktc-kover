@@ -4,7 +4,7 @@ A self-contained local Kotlin Toolchain plugin for JVM coverage with **Kover 0.9
 It runs the project's tests with the Kover agent, generates HTML and JaCoCo-compatible
 XML, and checks a minimum line coverage percentage.
 
-Pinned to **Kotlin Toolchain 0.14.1** and its default Kotlin 2.4.20. Supported hosts:
+Pinned to **Kotlin Toolchain 0.15.0** and its default Kotlin 2.5.0. Supported hosts:
 macOS and Linux. Coverage uses the consuming project's own wrapper and test settings.
 The sequential runner reuses the normal build directory and executes JVM tests once.
 
@@ -25,10 +25,10 @@ For the sequential CI runner, install **JDK 25 and Kotlin 2.4.21+** with `kotlin
 on `PATH`. This script runner is separate from the project's pinned `./kotlin`
 Toolchain wrapper. The standalone command above uses only the wrapper.
 
-From your consumer project, use the [ktc-plugins installer](https://github.com/Heapy/ktc-plugins):
+From your consumer project, use [ktc-plugins](https://github.com/Heapy/ktc-plugins) 0.4.0 or later.
 
 ```sh
-./ktc-plugins add Heapy/ktc-kover --tag v0.2.1 --enable-in app
+./ktc-plugins add Heapy/ktc-kover --tag v0.2.2 --enable-in app
 ```
 
 Replace `app` with your consumer module path. The root [`ktc-plugin.yaml`](ktc-plugin.yaml)
@@ -188,7 +188,7 @@ deleting other module/platform diagnostics. CI runs these on Ubuntu and macOS.
 
 - [Kover agent configuration](https://github.com/Kotlin/kotlinx-kover/blob/v0.9.11/kover-jvm-agent/docs/index.md)
 - [Kover reporting implementation](https://github.com/Kotlin/kotlinx-kover/blob/v0.9.11/kover-features-jvm/src/main/java/kotlinx/kover/features/jvm/KoverLegacyFeatures.kt)
-- [Toolchain JVM argument parsing](https://github.com/JetBrains/kotlin-toolchain/blob/v0.14.1/sources/amper-cli/src/org/jetbrains/amper/cli/options/userJvmArgsOption.kt)
+- [Toolchain JVM argument parsing](https://github.com/JetBrains/kotlin-toolchain/blob/v0.15.0/sources/amper-cli/src/org/jetbrains/amper/cli/options/userJvmArgsOption.kt)
 
 Apache-2.0; see [LICENSE](LICENSE). Kover and Kotlin Toolchain retain their respective
 upstream licenses. This project is an independent integration.
